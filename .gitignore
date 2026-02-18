@@ -1,0 +1,4 @@
+*.mp4
+*.db
+*.pt
+yolo11n_openvino_model/
